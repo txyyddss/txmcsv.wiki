@@ -1,1 +1,1 @@
-# This is the wiki of MT Network, every member is encouraged to edit the wiki to help everyone.
+Moved to [MTN WIKI](https://txyyds.gitbook.io/mtnetwork/)

@@ -1,1 +1,1 @@
-Moved to [MTN WIKI](https://txyyds.gitbook.io/mtnetwork/)
+Migrated to [MTN WIKI](https://txyyds.gitbook.io/mtnetwork/)
